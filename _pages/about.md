@@ -16,6 +16,7 @@ My research lies at the intersection of artificial intelligence (AI), knowledge 
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Two papers have been accepted by AAAI 2027.
 - *2026.11*: &nbsp;🎉🎉 One paper has been accepted by KDD 2027.
 - *2026.10*: &nbsp;🎉🎉 One paper has been accepted by IEEE IOTJ.
 - *2026.09*: &nbsp;🎉🎉 One paper has been accepted by IEEE T-AFFC.
