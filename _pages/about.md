@@ -16,6 +16,7 @@ My research lies at the intersection of artificial intelligence (AI), knowledge 
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Two papers have been accepted by ICLR 2027.
 - *2026.12*: &nbsp;🎉🎉 I have been invited to serve as an Area Chair for ACMMM 2027.
 - *2026.12*: &nbsp;🎉🎉 One paper has been accepted by IEEE T-VT.
 - *2026.12*: &nbsp;🎉🎉 Two papers have been accepted by AAAI 2027.
