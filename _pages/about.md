@@ -215,6 +215,10 @@ Rufan Bai, Tianyi Xue, Tiantian Zhou, Weiwei Wu, Changle Li, **Yuhuan Lu\***
 
 
 # 📚 Academic Services
+## Area Chair (or SPC member)
+- AAAI 2027
+- ACMMM 2027
+
 ## Program Committee
 - Main Track, NeurIPS
 - Main Track, ICML
@@ -224,6 +228,11 @@ Rufan Bai, Tianyi Xue, Tiantian Zhou, Weiwei Wu, Changle Li, **Yuhuan Lu\***
 - Artificial Intelligence for Social Impact Track, AAAI
 - Web4Good Special Track, WWW
 - AI and Social Good Special Track, IJCAI
+
+## Associate Editor (or Guest Editor)
+- IEEE Transactions on Consumer Electronics
+- IEEE Internet of Things Journal
+- Expert Systems
 
 ## Journal Reviewer
 - IEEE Transactions on Pattern Analysis and Machine Intelligence
