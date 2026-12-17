@@ -16,6 +16,7 @@ My research lies at the intersection of artificial intelligence (AI), knowledge 
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 I have been invited to serve as an Area Chair for ACMMM 2027.
 - *2026.12*: &nbsp;🎉🎉 One paper has been accepted by IEEE T-VT.
 - *2026.12*: &nbsp;🎉🎉 Two papers have been accepted by AAAI 2027.
 - *2026.11*: &nbsp;🎉🎉 One paper has been accepted by KDD 2027.
@@ -27,6 +28,7 @@ My research lies at the intersection of artificial intelligence (AI), knowledge 
 - *2026.07*: &nbsp;🎉🎉 One paper has been accepted by IEEE T-CE.
 - *2026.06*: &nbsp;🎉🎉 One paper has been accepted by ECCV 2026.
 - *2026.06*: &nbsp;🎉🎉 I have joined the editorial board of [Expert Systems](https://onlinelibrary.wiley.com/journal/14680394) as an **Associate Editor**.
+- *2026.06*: &nbsp;🎉🎉 I have been invited to serve as a Senior Program Committee (SPC) member for AAAI 2027.
 - *2026.05*: &nbsp;🎉🎉 One paper has been accepted by ICML 2026.
 - *2026.04*: &nbsp;🎉🎉 I have served as an International Collaborator on a JST CREST project.
 - *2026.03*: &nbsp;🎉🎉 One paper has been accepted by IEEE T-ITS.
