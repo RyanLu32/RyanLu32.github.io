@@ -16,6 +16,7 @@ My research lies at the intersection of artificial intelligence (AI), knowledge 
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 I visited and delivered invited talks at Xi'an Jiaotong University (西安交通大学), Northwestern Polytechnical University (西北工业大学), and Beihang University (北京航空航天大学).
 - *2026.12*: &nbsp;🎉🎉 Two papers have been accepted by ICLR 2027.
 - *2026.12*: &nbsp;🎉🎉 I have been invited to serve as an Area Chair for ACMMM 2027.
 - *2026.12*: &nbsp;🎉🎉 One paper has been accepted by IEEE T-VT.
